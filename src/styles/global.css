@@ -1,0 +1,44 @@
+/* 全局样式 - 提取自原站 app.css 核心规则 */
+@font-face{font-family:regular;src:url('/fonts/PingFangRegular.ttf')}
+@font-face{font-family:semibold;src:url('/fonts/PingFangSemibold.ttf')}
+@font-face{font-family:light;src:url('/fonts/PingFangLight.ttf')}
+@font-face{font-family:ttf-semibold;src:url('/fonts/PingFangSemibold.ttf')}
+@font-face{font-family:ttf-HYX;src:url('/fonts/HYXingHeJianDui-105U.ttf')}
+/* 源码里多处写作 HYXingHeJianDui（字体注册名实为 ttf-HYX），补别名避免 fallback 成系统粗体 */
+@font-face{font-family:HYXingHeJianDui;src:url('/fonts/HYXingHeJianDui-105U.ttf')}
+/* 原站价格数字专用 DIN 粗体（源码 app.css 注册名 DINPro → static/fonts/din-bold-2.ttf），漏注册会 fallback 成苹方 */
+@font-face{font-family:DINPro;src:url('/fonts/din-bold-2.ttf') format('truetype');font-weight:700;font-display:swap}
+/* 原站另外三套字体注册名，页面已在用 font-family 引用，此前缺注册会 fallback 成系统字体 */
+@font-face{font-family:AaWeiLaiHei;src:url('/fonts/AaWeiLaiHei95.ttf')}
+@font-face{font-family:bold;src:url('/fonts/BarlowSemiBold.ttf')}
+@font-face{font-family:zcool;src:url('/fonts/zcoolwenyitiRegular.ttf')}
+
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+/* uni-app rem 基准：750rpx = 23.4375rem = 100vw，随屏宽等比缩放（与原站一致） */
+html{font-size:calc(100vw / 23.4375)}
+html,body{width:100%;min-height:100%;font-family:regular,'PingFang SC',-apple-system,sans-serif;color:#0e0e0f;background:#fff}
+body{overflow-x:hidden}
+#app{width:100%;min-height:100vh}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+
+/* 移动端容器：模拟 375px 设计稿，rem 基准 16 */
+.app-shell{width:100%;max-width:23.4375rem;margin:0 auto;min-height:100vh;position:relative;overflow:hidden;background:#fff}
+
+/* 通用工具类（来自原站编译产物） */
+.flex{display:flex}
+.item-center{align-items:center}
+.justify-between{justify-content:space-between}
+.relative{position:relative}
+.absolute{position:absolute}
+.text-overflow-1{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bg-theme{background-color:#2c52ee}
+.color-theme{color:#2c52ee}
+.font-600{font-weight:600}
+.font-500{font-weight:500}
+.mt-8rpx{margin-top:.25rem}
+.w-60rpx{width:1.875rem}
+.h-48rpx{height:1.5rem}
+.font-size-22rpx{font-size:.6875rem}
+.font-size-36rpx{font-size:1.125rem}
+.gap{gap:.5rem}

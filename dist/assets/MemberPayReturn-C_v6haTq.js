@@ -1,0 +1,1 @@
+import{_ as t,p as a,c as r,f as s,o}from"./index-DInU0Kvl.js";const c={class:"vip-rai-page"},n={__name:"MemberPayReturn",setup(_){const e=s();return a(()=>e.replace("/pages/member/index")),(p,u)=>(o(),r("div",c))}},d=t(n,[["__scopeId","data-v-15183423"]]);export{d as default};

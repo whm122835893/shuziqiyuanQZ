@@ -1,0 +1,1 @@
+const e={},s=e||{},a=(s.VITE_API_BASE||"/api").replace(/\/$/,""),_=(s.VITE_IMG_BASE||"").replace(/\/$/,"");(s.VITE_SITE_URL||"").replace(/\/$/,"");const i=r=>{if(!r)return"";const t=String(r);return/^https?:\/\//i.test(t)||t.startsWith("/img/")||t.startsWith("data:")?t:_+(t.startsWith("/")?t:"/"+t)};export{a as A,_ as I,i};
